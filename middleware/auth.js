@@ -11,7 +11,7 @@ function checkforAuthoriztion(req, res, next) {
 
   const token = uid;
   const user = getuser(token);
-  console.log(user);
+  // console.log(user);
   req.user = user;
   next();
 }
